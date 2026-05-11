@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — Order in the Courts</title>
+  <meta name="description" content="Shop pickleball graphic tees, apparel, and custom products from Order in the Courts. Support your local GTA artist." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="OrderInTheCourts home">
+        <svg class="logo-mark" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="3" y="7" width="26" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+          <line x1="16" y1="7" x2="16" y2="25" stroke="currentColor" stroke-width="1.5" stroke-dasharray="1.5 2" opacity="0.55"/>
+          <line x1="3" y1="16" x2="29" y2="16" stroke="currentColor" stroke-width="1" opacity="0.35"/>
+          <circle cx="22" cy="20" r="2.6" fill="#c8ff00"/>
+        </svg>
+        <span class="logo-word">Order<span class="logo-word-accent">InThe</span>Courts</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="equipment.html">Rental</a></li>
+        <li><a href="shop.html" class="active">Shop</a></li>
+        <li><a href="contact.html" class="nav-cta">Book a Lesson</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="equipment.html">Rental Equipment</a>
+    <a href="shop.html">Shop</a>
+    <a href="contact.html">Contact & Book</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>Shop</span>
+      </div>
+      <p class="section-eyebrow">Apparel & Customs</p>
+      <h1 class="display-lg" style="margin-bottom:28px">
+        Rep the <span class="text-lime">Court.</span>
+      </h1>
+      <p style="font-size:1.1rem;color:var(--light-gray);max-width:560px;line-height:1.8">
+        Graphic tees, custom pickleball products, and the freshest pickleball apparel in the GTA. Support your local artist.
+      </p>
+    </div>
+  </section>
+
+  <!-- SHOP TABS / CATEGORIES -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <!-- Filter pills -->
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:40px" id="filterBar">
+        <button class="btn btn-primary btn-sm filter-btn" data-filter="all">All</button>
+        <button class="btn btn-outline btn-sm filter-btn" data-filter="tee">Graphic Tees</button>
+        <button class="btn btn-outline btn-sm filter-btn" data-filter="blockers">Kitchen Blockers</button>
+        <button class="btn btn-outline btn-sm filter-btn" data-filter="custom">Custom Items</button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="productsGrid">
+
+        <!-- ── GRAPHIC TEES ── -->
+        <div class="product-card fade-up" data-cat="tee">
+          <div class="product-img">
+            <img
+              src="https://static.wixstatic.com/media/073aba_ac40f290dc694192a7c81009f77a9b0a~mv2.jpg/v1/crop/x_346,y_0,w_1135,h_1135/fill/w_400,h_500,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Pickleball%20BALLS%201.jpg"
+              alt="OrderInTheCourts Court Tee"
+              loading="lazy"
+            />
+            <span class="product-badge">New Drop</span>
+            <div class="product-info">
+              <div class="product-name">OrderInTheCourts Court Tee</div>
+              <div class="product-price">Graphic Shirt Print</div>
+              <div class="product-cta">
+                <span class="product-tag">Graphic Tee</span>
+                <a href="contact.html" class="btn btn-primary btn-sm">Order →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-up delay-1" data-cat="tee">
+          <div class="product-img">
+            <img
+              src="https://static.wixstatic.com/media/073aba_54623b715c804bc980452d2128b93d4e~mv2.jpg/v1/crop/x_0,y_36,w_609,h_733/fill/w_400,h_500,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Selkirk%20Paddle%201.jpg"
+              alt="Kitchen Blocker Tee"
+              loading="lazy"
+            />
+            <span class="product-badge">Fan Fave</span>
+            <div class="product-info">
+              <div class="product-name">Kitchen Blocker Tee</div>
+              <div class="product-price">Graphic Shirt Print</div>
+              <div class="product-cta">
+                <span class="product-tag">Graphic Tee</span>
+                <a href="contact.html" class="btn btn-primary btn-sm">Order →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-up delay-2" data-cat="tee">
+          <div class="product-img">
+            <img
+              src="https://static.wixstatic.com/media/073aba_dacce92ad07a4db5aad1f0286457a8ac~mv2.jpg/v1/crop/x_336,y_0,w_1492,h_1492/fill/w_400,h_500,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Pickleball%20NET%201.jpg"
+              alt="The Ones Collection Tee"
+              loading="lazy"
+            />
+            <span class="product-badge">Limited</span>
+            <div class="product-info">
+              <div class="product-name">The "Ones" Collection</div>
+              <div class="product-price">Custom Printed — Limited Run</div>
+              <div class="product-cta">
+                <span class="product-tag">Graphic Tee</span>
+                <a href="contact.html" class="btn btn-primary btn-sm">Get Yours →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── KITCHEN BLOCKERS (Eye Protection) ── -->
+        <div class="product-card fade-up delay-3" data-cat="blockers">
+          <div class="product-img">
+            <img
+              src="https://kitchenblockers.com/cdn/shop/files/20260123_USAPickleball_ac070_BW.jpg?v=1770393632&width=750"
+              alt="Kitchen Blockers Classic — Lens-Free Pickleball Eye Protection"
+              loading="lazy"
+            />
+            <span class="product-badge" style="background:#00e5ff;color:#000">Lens-Free</span>
+            <div class="product-info">
+              <div class="product-name">Kitchen Blockers Classic</div>
+              <div class="product-price">No Fog · No Distortion · Full Protection</div>
+              <div class="product-cta">
+                <span class="product-tag" style="color:#00e5ff">★ 4.93 · 50,000+ Players</span>
+                <a href="contact.html" class="btn btn-primary btn-sm">Order →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-up" data-cat="blockers">
+          <div class="product-img">
+            <img
+              src="https://kitchenblockers.com/cdn/shop/files/KB_Social_Ads_SlimFit_1080x1080px_2026_ThinkSlimCallouts_FIN.jpg?v=1771426154&width=750"
+              alt="Kitchen Blockers SlimFit — Re-engineered for narrower face shapes"
+              loading="lazy"
+            />
+            <span class="product-badge" style="background:#00e5ff;color:#000">New SlimFit</span>
+            <div class="product-info">
+              <div class="product-name">Kitchen Blockers SlimFit</div>
+              <div class="product-price">Narrower Fit · Adjustable Strap · Carrying Case</div>
+              <div class="product-cta">
+                <span class="product-tag" style="color:#00e5ff">As Seen on GMA</span>
+                <a href="contact.html" class="btn btn-primary btn-sm">Order →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-up delay-1" data-cat="blockers">
+          <div class="product-img">
+            <img
+              src="https://kitchenblockers.com/cdn/shop/files/image000000_7_BW.jpg?v=1770393752&width=750"
+              alt="Kitchen Blockers — Pro Players Wearing Eye Protection"
+              loading="lazy"
+            />
+            <span class="product-badge" style="background:#00e5ff;color:#000">Official Retailer</span>
+            <div class="product-info">
+              <div class="product-name">Kitchen Blockers Bundle</div>
+              <div class="product-price">Classic + SlimFit · Multiple Colours Available</div>
+              <div class="product-cta">
+                <span class="product-tag" style="color:#00e5ff">Direct Retailer</span>
+                <a href="contact.html" class="btn btn-primary btn-sm">Inquire →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── CUSTOM ITEMS ── -->
+        <div class="product-card fade-up delay-2" data-cat="custom">
+          <div class="product-img">
+            <img
+              src="https://static.wixstatic.com/media/073aba_dacce92ad07a4db5aad1f0286457a8ac~mv2.jpg/v1/crop/x_336,y_0,w_1492,h_1492/fill/w_400,h_500,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Pickleball%20NET%201.jpg"
+              alt="Custom Paddle Design"
+              loading="lazy"
+            />
+            <span class="product-badge">Custom</span>
+            <div class="product-info">
+              <div class="product-name">Custom Paddle Design</div>
+              <div class="product-price">Personalized Gear</div>
+              <div class="product-cta">
+                <span class="product-tag">Custom Item</span>
+                <a href="contact.html" class="btn btn-primary btn-sm">Inquire →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-up delay-3" data-cat="custom">
+          <div class="product-img">
+            <img
+              src="https://static.wixstatic.com/media/073aba_54623b715c804bc980452d2128b93d4e~mv2.jpg/v1/crop/x_0,y_36,w_609,h_733/fill/w_400,h_500,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Selkirk%20Paddle%201.jpg"
+              alt="Custom Gear Bundle"
+              loading="lazy"
+            />
+            <span class="product-badge">Bundle</span>
+            <div class="product-info">
+              <div class="product-name">Custom Gear Bundle</div>
+              <div class="product-price">Full Custom Kit</div>
+              <div class="product-cta">
+                <span class="product-tag">Custom</span>
+                <a href="contact.html" class="btn btn-primary btn-sm">Inquire →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- KITCHEN BLOCKERS AUTHORITY STRIP -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div style="background:var(--card-bg);border:1px solid #00e5ff22;border-radius:var(--radius-xl);padding:48px 52px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center" class="fade-up">
+        <div>
+          <p style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:#00e5ff;margin-bottom:12px">Official Direct Retailer</p>
+          <h2 class="display-sm" style="margin-bottom:16px">We Carry <span style="color:#00e5ff">Kitchen Blockers.</span></h2>
+          <p style="font-size:0.93rem;color:var(--light-gray);line-height:1.8;max-width:600px;margin-bottom:0">
+            Kitchen Blockers are the world's first <strong style="color:var(--white)">lens-free pickleball eye protection</strong> — designed to protect your eyes from 40–60 MPH shots at the kitchen line, without fogging or distorted vision. Trusted by <strong style="color:var(--white)">50,000+ players</strong> and as seen on <strong style="color:var(--white)">Good Morning America</strong>. Order in the Courts is an authorized direct retailer.
+          </p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:14px;align-items:center;flex-shrink:0">
+          <div style="text-align:center;padding:20px 32px;border:1px solid #00e5ff33;border-radius:var(--radius-lg)">
+            <div style="font-family:'Bebas Neue',sans-serif;font-size:2.8rem;color:#00e5ff;line-height:1">4.93</div>
+            <div style="font-size:0.72rem;color:var(--gray);letter-spacing:0.08em;margin-top:4px">★★★★★ · 284 Reviews</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary btn-sm" style="width:100%;text-align:center">Order Yours →</a>
+          <a href="https://kitchenblockers.com" target="_blank" rel="noopener" style="font-size:0.75rem;color:var(--gray);text-decoration:none;text-align:center">kitchenblockers.com ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOM ITEMS CALLOUT -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+        <div style="background:var(--lime);border-radius:var(--radius-xl);padding:60px 52px;position:relative;overflow:hidden" class="fade-up">
+          <div style="position:absolute;right:-60px;top:-60px;width:300px;height:300px;border-radius:50%;background:rgba(0,0,0,0.06)"></div>
+          <div style="position:relative;z-index:1">
+            <p style="font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:rgba(0,0,0,0.55);margin-bottom:20px">Custom Products</p>
+            <h2 class="display-sm" style="color:var(--black);margin-bottom:20px">Make It <br>Uniquely Yours.</h2>
+            <p style="font-size:0.92rem;color:rgba(0,0,0,0.65);line-height:1.75;margin-bottom:32px">
+              Order custom pickleball gear with your own designs, logos, team names, or artwork. Perfect for clubs, tournaments, and corporate teams.
+            </p>
+            <a href="contact.html" class="btn btn-dark">Start a Custom Order <span class="arrow-icon" style="background:rgba(200,255,0,0.2)">↗</span></a>
+          </div>
+        </div>
+        <div style="background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius-xl);padding:60px 52px;position:relative;overflow:hidden" class="fade-up delay-1">
+          <div style="position:absolute;right:-60px;top:-60px;width:300px;height:300px;border-radius:50%;background:var(--lime);filter:blur(100px);opacity:0.04"></div>
+          <div style="position:relative;z-index:1">
+            <p style="font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--lime);margin-bottom:20px">Support Local</p>
+            <h2 class="display-sm" style="margin-bottom:20px">Local <span class="text-lime">Artist.</span><br>Real Art.</h2>
+            <p style="font-size:0.92rem;color:var(--light-gray);line-height:1.75;margin-bottom:32px">
+              Every OrderInTheCourts design is created by local artists. When you buy our gear, you're supporting local Canadian talent and the growing pickleball community.
+            </p>
+            <a href="about.html" class="btn btn-outline">Our Story <span class="arrow-icon">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo"><span class="logo-dot"></span>Order in the Courts</div>
+          <p class="footer-desc">GTA's go-to destination for all things Pickleball. Apparel, coaching, equipment rental, and custom gear — shipped right to your door.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com" class="social-btn" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+            <a href="https://www.instagram.com" class="social-btn" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+            <a href="https://www.twitter.com" class="social-btn" target="_blank" rel="noopener" aria-label="Twitter">𝕏</a>
+            <a href="https://www.pinterest.com" class="social-btn" target="_blank" rel="noopener" aria-label="Pinterest">P</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-heading">Quick Links</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="shop.html">Graphic Tees</a></li>
+            <li><a href="equipment.html">Rental Equipment</a></li>
+            <li><a href="shop.html">Custom Items</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Services</p>
+          <ul class="footer-links">
+            <li><a href="contact.html">Beginner Lessons</a></li>
+            <li><a href="contact.html">Corporate Events</a></li>
+            <li><a href="equipment.html">Equipment Rental</a></li>
+            <li><a href="shop.html">Apparel</a></li>
+            <li><a href="shop.html">Custom Products</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Help</p>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="contact.html#faq">FAQ</a></li>
+            <li><a href="mailto:orderinthecourts@hotmail.com">orderinthecourts@hotmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Order in the Courts. All rights reserved.</p>
+        <p class="footer-credits">Serving the Greater Toronto Area 🇨🇦</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    // Filter functionality
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const productCards = document.querySelectorAll('#productsGrid .product-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => { b.classList.remove('btn-primary'); b.classList.add('btn-outline'); });
+        btn.classList.add('btn-primary');
+        btn.classList.remove('btn-outline');
+        const filter = btn.dataset.filter;
+        productCards.forEach(card => {
+          const cats = card.dataset.cat || '';
+          if (filter === 'all' || cats.includes(filter)) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
